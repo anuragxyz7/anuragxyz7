@@ -1,5 +1,5 @@
 
-# Hi there 👋 I'm Anurag
+# Hello, I'm Anurag Anand
 
 ## 🚀 About Me
 I'm a full-stack developer passionate about building amazing web applications.
@@ -9,6 +9,5 @@ I'm a full-stack developer passionate about building amazing web applications.
 - **Backend:** Node.js, Python, Express
 - **Database:** MongoDB
 
-
-## 📫 How to Reach Me
+## 📫 Let's Connect
 - Email: anurag.xyz.27@gmail.com
