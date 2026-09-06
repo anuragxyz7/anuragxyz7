@@ -1,105 +1,70 @@
-# Hi, I'm Anurag Anand 👋
+# Anurag Anand
 
-🎓 Computer Science student at **Vellore Institute of Technology (VIT)**
-💻 Interested in **Software Engineering, Backend Systems & AI/ML**
-🚀 I enjoy building projects that combine **strong engineering fundamentals with real-world applications.**
+**Backend · Systems · AI**
 
----
+I like understanding what happens **behind the API**.
 
-## 🛠️ Tech Stack
-
-**Languages**
-
-* C++
-* Python
-* JavaScript
-
-**Backend & Web**
-
-* Node.js
-* Express.js
-* FastAPI
-* React
-* Tailwind CSS
-
-**Databases & Tools**
-
-* MongoDB
-* ChromaDB
-* Git & GitHub
-* Docker
-
-**AI / ML**
-
-* LangChain
-* LangGraph
-* RAG
-* Vector Databases
-* Embeddings
-
----
-
-## 🚀 Featured Projects
-
-### 🔹 [Code Room](https://github.com/anuragxyz7/Code-Room)
-
-A collaborative online coding environment with **code execution sandboxing**, allowing users to safely run code in an isolated environment.
-
-**Tech:** JavaScript, Node.js, Docker
-
----
-
-### 🔹 [Distributed Rate Limiter](https://github.com/anuragxyz7/Distributed-Rate-Limiter)
-
-A C++ rate limiter designed around the **Token Bucket algorithm**, with concurrent request handling and thread synchronization.
-
-**Tech:** C++, Multithreading, Mutex, cpp-httplib
-
----
-
-### 🔹 [AI Assistant](https://github.com/anuragxyz7/AI-Assistant)
-
-A Chrome extension and backend that uses **RAG to interact with YouTube video transcripts**, enabling users to ask questions about the content they're watching.
-
-**Tech:** Python, FastAPI, LangChain, ChromaDB, HuggingFace Embeddings
-
----
-
-### 🔹 [TourNama](https://github.com/anuragxyz7/TourNama)
-
-A web-based tourism platform designed to help users explore and interact with travel-related content.
-
-**Tech:** HTML, CSS, JavaScript, Python
-
----
-
-## 🧠 Currently Learning
-
-* Data Structures & Algorithms
-* Low-Level & System Design
-* Distributed Systems
-* Backend Engineering
-* Generative AI & RAG Systems
-
----
-
-## 📊 What I Like Building
+Recently I've been building things around **concurrent systems, rate limiting, code execution, sandboxing, and RAG pipelines** — mostly to understand how these systems actually work rather than just using abstractions.
 
 ```text
-Backend Systems     ████████████████████
-System Design       ██████████████████
-AI / RAG            ████████████████
-Web Development     ██████████████
-Problem Solving     ███████████████████
+C++  ─────────────── Systems / Concurrency
+Python ───────────── AI / RAG / Backend
+JavaScript ───────── Web / Runtime
+Docker ───────────── Isolation / Deployment
 ```
 
+### Things I've Built
+
+**[Code Room](https://github.com/anuragxyz7/Code-Room)**
+A browser-based coding environment with **sandboxed code execution**.
+
+> Exploring how code can be executed safely without allowing user programs to interfere with the host system.
+
+**[Distributed Rate Limiter](https://github.com/anuragxyz7/Distributed-Rate-Limiter)**
+A C++ implementation of a **Token Bucket rate limiter** with concurrent request handling.
+
+> Built to understand synchronization, mutexes and what happens when multiple requests hit shared state simultaneously.
+
+**[AI Assistant](https://github.com/anuragxyz7/AI-Assistant)**
+A YouTube-focused **RAG system** that processes transcripts, creates embeddings and retrieves relevant context for question answering.
+
+> Exploring the pipeline from raw data → chunks → embeddings → vector search → LLM response.
+
+**[TourNama](https://github.com/anuragxyz7/TourNama)**
+A web application built as an exploration of full-stack development and product-oriented application design.
+
 ---
 
-## 📫 Connect With Me
+### What I'm Interested In
 
-* 📧 **Email:** [anurag.xyz.27@gmail.com](mailto:anurag.xyz.27@gmail.com)
-* 💻 **GitHub:** [anuragxyz7](https://github.com/anuragxyz7)
+```text
+Backend Engineering
+        ↓
+APIs · Concurrency · Databases · Caching
+        ↓
+Systems
+        ↓
+Rate Limiting · Sandboxing · Distributed Systems
+        ↓
+AI Engineering
+        ↓
+RAG · Embeddings · Vector Search · LLM Applications
+```
+
+I'm particularly interested in the intersection of **backend systems and AI** — building applications where the AI is backed by solid engineering rather than just an API call.
 
 ---
 
-⭐ Feel free to explore my repositories and connect with me!
+### Currently
+
+* Solving **DSA** in C++
+* Learning **LLD & System Design**
+* Building backend-oriented projects
+* Exploring **RAG and AI application architecture**
+* Trying to understand systems by **building them from scratch**
+
+---
+
+### Find me
+
+[GitHub](https://github.com/anuragxyz7) · [LinkedIn](https://linkedin.com/in/anurag-anand-205217252) · [Email](mailto:anurag.xyz.27@gmail.com)
