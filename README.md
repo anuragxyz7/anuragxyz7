@@ -4,7 +4,7 @@
 
 I like understanding what happens **behind the API**.
 
-Recently I've been building things around **concurrent systems, rate limiting, code execution, sandboxing, and RAG pipelines** — mostly to understand how these systems actually work rather than just using abstractions.
+Recently I've been building things around **concurrent systems, rate limiting, code execution, sandboxing, and RAG pipelines** mostly to understand how these systems actually work.
 
 ```text
 C++  ─────────────── Systems / Concurrency
@@ -51,7 +51,7 @@ AI Engineering
 RAG · Embeddings · Vector Search · LLM Applications
 ```
 
-I'm particularly interested in the intersection of **backend systems and AI** — building applications where the AI is backed by solid engineering rather than just an API call.
+I'm particularly interested in the intersection of **backend systems and AI**, building applications where the AI is backed by engineering and not just an API call.
 
 ---
 
